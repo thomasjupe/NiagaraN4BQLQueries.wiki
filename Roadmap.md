@@ -1,26 +1,26 @@
 
-#Add to Query Lists
+# Add to Query Lists
 
-#Submit links 
+# Submit links 
 This will raise awareness for engineers of the projects existence 
 
-#Improve Wiki Format 
+# Improve Wiki Format 
 Add images and Code sections
 
 # BQL for Beginners
 BQL Query Builder
 Format Explanations
 
-# #Case Uses
+# Case Uses
 Display common case studies and community submissions
 
-# #GUI Examples 
+# GUI Examples 
 Display case studies and community submissions
 
-# #Report Examples
+# Report Examples
 Display case studies and community submissions
 
-# #Future Repositories & Projects
+# Future Repositories & Projects
 N4 Program Service
 BQL > BQL Exponent
  
